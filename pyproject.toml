@@ -1,0 +1,24 @@
+[project]
+name = "postcode-parquet"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "MichaelHanksSF",email = "michael.hanks@socialfinance.org.uk"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas (>=2.3.3,<3.0.0)",
+    "pyarrow (>=21.0.0,<22.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "postcode_parquet", from = "src"}]
+
+[tool.poetry.scripts]
+postcode-parquet = "main:main"
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
